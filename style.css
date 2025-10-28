@@ -1,0 +1,10 @@
+.one::after{
+    content: "Helal";
+    background-color: yellow;
+    color: blue;
+}
+.one::before{
+    content: "wellcome    ";
+    background-color: rgb(224, 13, 129);
+    color: rgb(2, 2, 14);
+}
